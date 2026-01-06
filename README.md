@@ -1,0 +1,2 @@
+# Integration-of-Digital-twin-with-MPPT-for-solar-pv-operations-under-partial-shading-conditions
+Digital Twin–assisted MPPT system for solar PV under partial shading. A real-time boost-converter digital twin works with an intelligent MPPT to adjust duty cycle using only voltage and current sensing, improving tracking speed, stability, and power extraction without irradiance or temperature sensors.
